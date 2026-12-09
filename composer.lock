@@ -84,16 +84,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.7",
+            "version": "2.10.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "8eb53e906fd60c67038d22f1f1cab420ed58b8be"
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/8eb53e906fd60c67038d22f1f1cab420ed58b8be",
-                "reference": "8eb53e906fd60c67038d22f1f1cab420ed58b8be",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
                 "shasum": ""
             },
             "require": {
@@ -187,8 +187,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-31T13:35:37+00:00",
-            "published-time": "2026-10-31T13:35:57+00:00"
+            "time": "2026-12-01T12:13:14+00:00",
+            "published-time": "2026-12-01T12:13:25+00:00"
         },
         {
             "name": "league/config",
@@ -710,16 +710,16 @@
         },
         {
             "name": "wnx/changelog-updater",
-            "version": "v1.13.0",
+            "version": "v1.13.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stefanzweifel/php-changelog-updater.git",
-                "reference": "38a344b4abafba27118fc4f0d09afa1016c85414"
+                "reference": "7b0ae814ec7240e15fb20156be9d3288d3444423"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stefanzweifel/php-changelog-updater/zipball/38a344b4abafba27118fc4f0d09afa1016c85414",
-                "reference": "38a344b4abafba27118fc4f0d09afa1016c85414",
+                "url": "https://api.github.com/repos/stefanzweifel/php-changelog-updater/zipball/7b0ae814ec7240e15fb20156be9d3288d3444423",
+                "reference": "7b0ae814ec7240e15fb20156be9d3288d3444423",
                 "shasum": ""
             },
             "require": {
@@ -777,21 +777,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-17T08:30:55+00:00",
-            "published-time": "2026-11-17T08:31:50+00:00"
+            "time": "2026-12-09T08:27:05+00:00",
+            "published-time": "2026-12-09T08:27:43+00:00"
         },
         {
             "name": "wnx/commonmark-markdown-renderer",
-            "version": "v1.7.1",
+            "version": "v1.7.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stefanzweifel/commonmark-markdown-renderer.git",
-                "reference": "035733dc26f8ec9cf62cd1437315b8ab87f449df"
+                "reference": "09763933d2ffbfb1cab1f8b0949c14a6fc4050f2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stefanzweifel/commonmark-markdown-renderer/zipball/035733dc26f8ec9cf62cd1437315b8ab87f449df",
-                "reference": "035733dc26f8ec9cf62cd1437315b8ab87f449df",
+                "url": "https://api.github.com/repos/stefanzweifel/commonmark-markdown-renderer/zipball/09763933d2ffbfb1cab1f8b0949c14a6fc4050f2",
+                "reference": "09763933d2ffbfb1cab1f8b0949c14a6fc4050f2",
                 "shasum": ""
             },
             "require": {
@@ -831,7 +831,7 @@
             ],
             "support": {
                 "issues": "https://github.com/stefanzweifel/commonmark-markdown-renderer/issues",
-                "source": "https://github.com/stefanzweifel/commonmark-markdown-renderer/tree/v1.7.1"
+                "source": "https://github.com/stefanzweifel/commonmark-markdown-renderer/tree/v1.7.2"
             },
             "funding": [
                 {
@@ -839,8 +839,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-03T12:54:09+00:00",
-            "published-time": "2026-11-03T12:55:11+00:00"
+            "time": "2026-12-09T08:18:55+00:00",
+            "published-time": "2026-12-09T08:22:21+00:00"
         }
     ],
     "packages-dev": [],
